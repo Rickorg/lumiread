@@ -1,0 +1,84 @@
+# LumiRead - Development Todos
+
+## Completed
+- [x] Bookstore discovery interface with banners and categories
+- [x] Book detail page with Lumi's Take section
+- [x] Mini player for audio playback
+- [x] Reader component with reading/listening modes
+- [x] Sidebar and bottom navigation
+- [x] File Upload Feature - Full drag & drop file upload
+- [x] UploadsPage with grid/list views
+- [x] UploadedBookReader with TTS support
+- [x] LocalStorage persistence
+- [x] **RESTORED HOME SCREEN** with guide carousel, continue listening, feed content, top books
+- [x] Fixed navigation: Home → Library → Books → Assistant → Settings
+- [x] Green/emerald color scheme
+- [x] **TYPE TEXT FEATURE**: Save typed content to library with TTS
+- [x] **FREE BOOKS WITH GENRES**: 16 genres, language filters, sorting, see all page
+- [x] **BOOKS FOR LANGUAGE LEARNERS**: 8 categories, difficulty tags, Spanish/French
+- [x] **WISHLIST FEATURE**: Add/remove, toast notifications, empty state, count badge
+- [x] **BOOK DETAILS AS DECISION HUB**: Summary options, outline, accessibility, discovery
+- [x] **SPEECHIFY-STYLE LIBRARY (v43 FIX)**
+- [x] **READER INTERFACE (v44)**
+- [x] **READER V1 ENHANCEMENTS (v45)**
+- [x] **VOICE & LANGUAGE FEATURES (v46)**
+- [x] **SETTINGS FEATURE (v48-49)**:
+  - [x] Main Settings screen matching Speechify UI
+  - [x] Auto Skip Content screen with Skip All toggle
+  - [x] Daily Goal screen with weekly schedule
+  - [x] Voice Commands screen with 15+ supported commands
+  - [x] All settings persist to localStorage
+  - [x] Mobile access via profile button (U) in header
+- [x] **UPLOAD FUNCTIONALITY (v50-53)**:
+  - [x] Real PDF parsing with pdfjs-dist (CDN)
+  - [x] Real EPUB parsing with jszip
+  - [x] Real DOCX parsing with jszip
+  - [x] Chapter detection and extraction
+  - [x] Metadata extraction (title, author)
+  - [x] BookChapter type with title, content, startPage
+  - [x] UploadedBookReader with chapter navigation
+  - [x] Table of Contents modal
+  - [x] Previous/Next chapter buttons
+  - [x] HTML content rendering support
+  - [x] TTS with chapter-aware progression
+  - [x] Reading progress saved per chapter
+  - [x] Graceful error handling with fallbacks
+  - [x] Fixed TypeScript linting issues
+- [x] **FIREBASE AUTH INTEGRATION (v54-56)**:
+  - [x] AuthProvider wrapping app
+  - [x] isFirebaseConfigured flag for demo mode
+  - [x] Graceful handling when Firebase not configured
+  - [x] Fixed TypeScript errors in firebase-books.ts and firebase-storage.ts
+  - [x] AuthModal with sign in, sign up, forgot password
+  - [x] Settings page shows user profile when signed in
+  - [x] Sign In / Sign Out buttons in Settings
+  - [x] Profile buttons show user initial when signed in
+  - [x] Profile buttons show user icon when not signed in
+  - [x] Updated HomePage, LibraryPage, Bookstore with auth integration
+- [x] **NEW FEATURES (v57)**:
+  - [x] Created .env.example for Firebase credentials
+  - [x] Real TTS with Web Speech API (ttsService)
+  - [x] Camera OCR scanning with CameraScanPage
+  - [x] Folder organization in Library
+  - [x] FolderModal for creating/editing folders
+  - [x] Improved TTS in UploadedBookReader with voice selection
+- [x] **CLOUD SYNC (v58)**:
+  - [x] Cloud sync service for Firebase Firestore
+  - [x] useCloudSync hook for React components
+  - [x] Cloud Sync section in Settings with status indicator
+  - [x] Auto-sync on user login
+  - [x] Intelligent merge of local and cloud data
+
+## In Progress
+- [ ] Make GDrive integration work
+- [ ] Make Link import work
+
+## Upcoming Features
+- [ ] Summary player/reader implementation
+- [ ] Purchase flow with Stripe integration
+- [ ] Book annotations and highlights
+- [ ] Search within uploaded books
+- [ ] Background audio continuation (audio utility)
+- [ ] Optional mixing with system audio
+- [ ] Offline audio availability
+- [ ] Web Speech API integration for real voice commands
